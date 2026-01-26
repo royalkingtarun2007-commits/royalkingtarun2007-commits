@@ -1,55 +1,59 @@
-
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=FF6B81&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Tarun!;Python+Developer;Web+Developer;Tech+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=6EE7B7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Tarun;Web+Developer+%26+Data+Analytics+Enthusiast;Building+Clean+Interfaces+%26+Useful+Insights" alt="Typing SVG" />
 </h1>
+About Me
 
----
+I am a developer focused on building modern web applications and working with data to extract meaningful insights.
+My interests lie at the intersection of clean user interfaces, solid programming fundamentals, and data-driven problem solving.
 
-**Intermediate Python Programmer | Web Developer | Tech Enthusiast**  
-I’m passionate about building real-world projects and continuously improving my coding skills.  
-Currently exploring **Python**, **Web Development**, and learning **Java** 
+I enjoy learning by building real projects and continuously strengthening my understanding of programming, data structures, and analysis.
 
----
+🛠️ Skills & Tools
+Core Programming
 
-## Tech Stack & Tools
+Python — problem solving, data handling, analysis, and automation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
-</p>
+JavaScript — interactive UI logic and client-side scripting
 
----
+Web Development
 
-## Featured Projects
+HTML — semantic and structured markup
 
-| Project | Description | Tech Used |
-|----------|--------------|-----------|
-|  [**Calculator**](https://github.com/royalkingtarun2007-commits/first-git-project) | A simple calculator with clean UI. | HTML, CSS, JS |
-|  [**Number Guessing Game**](https://github.com/royalkingtarun2007-commits/Number_Guessing_Game) | A fun Python game that tests your guessing skills. | Python |
-|  [**To-Do List App**](https://github.com/royalkingtarun2007-commits/To_Do_List/blob/main/index.html) | Manage tasks with a responsive design and local storage. | HTML, CSS, JS |
+CSS — responsive layouts and modern UI styling
 
----
+Responsive Design — multi-device usability
 
-## About Me
+Data & Analysis
 
-- 🇮🇳 From **India**  
--  Currently learning **Python** & **Git**  
--  Comfortable with **Python**, **HTML**, **CSS**, **JavaScript**  
--  Exploring **Java** for backend and application development  
--  Goal: Build automation tools and mini web projects  
+Pandas — data cleaning and exploratory analysis
 
+Data Analysis — identifying trends and insights
 
+Data Visualization — dashboards and charts
 
-## Connect With Me
+Tools
 
-<p align="center">
-  <a href="mailto:royalkingtarun.2007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/royalkingtarun2007-commits"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>
-</p>
+Git & GitHub — version control and project management
+
+VS Code — primary development environment
+
+<p align="center"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /> </p>
+📌 Featured Projects
+Project	Description	Focus
+Customer Churn Analytics Dashboard	End-to-end data analysis project focused on understanding customer churn and presenting insights through dashboards.	Python, Pandas, Data Analysis
+CKW – Utility Platform	Full-stack foundation project with user authentication and scalable architecture for future utilities.	Web Development, Backend, Database
+
+Smaller experimental projects are available across my repositories and are used primarily for learning and practice.
+
+🎯 Current Focus
+
+Strengthening programming fundamentals and problem-solving
+
+Building data-driven applications
+
+Expanding full-stack development skills
+
+Turning learning into practical, documented projects
+
+📫 Connect With Me
+<p align="center"> <a href="mailto:royalkingtarun.2007@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="https://github.com/royalkingtarun2007-commits"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /> </a> </p> ```
