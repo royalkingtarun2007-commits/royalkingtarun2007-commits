@@ -3,59 +3,82 @@
 </p>
 
 <p align="center">
-  <strong>Web Development · Data Analytics</strong>
+  <strong>Backend / Full-Stack Developer (Early Career)</strong>
 </p>
 
 <p align="center">
-  Building clean web interfaces and working with data to create meaningful insights.
+  Building secure, data-driven web applications with a focus on backend logic,
+  authentication, and scalable systems.
 </p>
 
 ---
 
 ## About
 
-I am a developer focused on building **modern web applications** and applying
-**data-driven thinking** to solve real problems.
+I am an early-career **backend / full-stack developer** focused on building
+real, functional web applications.
 
-My work emphasizes clean structure, readable code, and strong fundamentals.
-I learn by building practical projects and continuously improving my
-problem-solving and analytical skills.
+My primary interest lies in **backend development**, where I work with
+authentication flows, REST APIs, and database-driven systems. I enjoy designing
+clean backend logic, structuring applications properly, and understanding how
+different parts of a system interact.
+
+I learn by building hands-on projects, debugging real issues, and improving
+code quality and application structure through practice.
 
 ---
 
 ## Technical Focus
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,mongodb,react,html,css,git,github&theme=dark" />
 </p>
 
-- **Python** — programming fundamentals, data structures, data analysis, automation  
-- **JavaScript** — client-side logic, DOM manipulation, interactive interfaces  
-- **HTML & CSS** — semantic structure, responsive layouts, modern UI styling  
-- **Data Analysis** — data cleaning, exploration, insight generation  
-- **Tools** — Git, GitHub, VS Code  
+### Backend / Full-Stack
+- **JavaScript (Node.js)** — backend logic, APIs, authentication flows  
+- **MongoDB** — document-based data modeling and CRUD operations  
+- **REST APIs** — request/response handling and integration  
+- **Authentication** — login systems, protected routes, user data handling  
+
+### Frontend
+- **React** — component-based UI and API integration  
+- **HTML & CSS** — semantic structure and responsive layouts  
+
+### Tools
+- **Git & GitHub** — version control and project collaboration  
+- **VS Code** — development and debugging  
 
 ---
 
 ## Selected Projects
 
-**Customer Churn Analytics Dashboard**  
-End-to-end data analysis project focused on understanding customer churn patterns
-and presenting insights through dashboards.
+### CKW – Full-Stack Utility Platform
+Backend-focused full-stack application featuring:
+- User authentication and authorization
+- Database-driven backend APIs
+- Structured backend logic with scalable architecture
 
-**CKW – Utility Platform**  
-Full-stack foundation project with user authentication and scalable architecture,
-designed to support future utility features.
+Designed as a foundation for future feature expansion.
 
-> Additional experiments and learning projects are available across my repositories.
+---
+
+### Customer Churn Analytics Dashboard (Beginner Project)
+End-to-end data analysis project focused on:
+- Cleaning and exploring customer data
+- Identifying churn patterns
+- Presenting insights through dashboards
+
+This project supports my understanding of how data informs product and
+engineering decisions.
 
 ---
 
 ## Current Direction
 
-- Strengthening programming and problem-solving fundamentals  
-- Building data-driven and full-stack projects  
-- Improving code quality, structure, and system design  
+- Deepening backend development fundamentals  
+- Improving API design and authentication workflows  
+- Strengthening application structure and system thinking  
+- Building real-world full-stack projects  
 
 ---
 
