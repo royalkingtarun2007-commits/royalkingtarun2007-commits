@@ -3,94 +3,99 @@
 </p>
 
 <p align="center">
-  <strong>Backend / Full-Stack Developer (Early Career)</strong>
-</p>
-
-<p align="center">
-  Building secure, data-driven web applications with a focus on backend logic,
-  authentication, and scalable systems.
+  <strong>Backend-Focused Full-Stack Developer</strong><br/>
+  Building secure, scalable, data-driven web systems.
 </p>
 
 ---
 
-## About
+## 🚀 About
 
-I am an early-career **backend / full-stack developer** focused on building
-real, functional web applications.
+Backend-focused developer building structured, real-world applications with emphasis on:
 
-My primary interest lies in **backend development**, where I work with
-authentication flows, REST APIs, and database-driven systems. I enjoy designing
-clean backend logic, structuring applications properly, and understanding how
-different parts of a system interact.
-
-I learn by building hands-on projects, debugging real issues, and improving
-code quality and application structure through practice.
+- REST API architecture  
+- Authentication & authorization (JWT)  
+- Database-driven backend systems  
+- Clean, modular project structure  
 
 ---
 
-## Technical Focus
+## 🛠 Core Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,mongodb,react,html,css,git,github&theme=dark" />
+### Backend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-Backend-1f2937?style=for-the-badge&logo=node.js&logoColor=green" />
+  <img src="https://img.shields.io/badge/Express.js-API-1f2937?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-1f2937?style=for-the-badge&logo=mongodb&logoColor=green" />
+  <img src="https://img.shields.io/badge/JWT-Auth-1f2937?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
-
-### Backend / Full-Stack
-- **JavaScript (Node.js)** — backend logic, APIs, authentication flows  
-- **MongoDB** — document-based data modeling and CRUD operations  
-- **REST APIs** — request/response handling and integration  
-- **Authentication** — login systems, protected routes, user data handling  
 
 ### Frontend
-- **React** — component-based UI and API integration  
-- **HTML & CSS** — semantic structure and responsive layouts  
 
-### Tools
-- **Git & GitHub** — version control and project collaboration  
-- **VS Code** — development and debugging  
+<p align="left">
+  <img src="https://img.shields.io/badge/React-UI-1f2937?style=for-the-badge&logo=react&logoColor=61dafb" />
+  <img src="https://img.shields.io/badge/HTML5-Markup-1f2937?style=for-the-badge&logo=html5&logoColor=e34f26" />
+  <img src="https://img.shields.io/badge/CSS3-Styling-1f2937?style=for-the-badge&logo=css3&logoColor=1572b6" />
+</p>
 
----
+### Development
 
-## Selected Projects
-
-### CKW – Full-Stack Utility Platform
-Backend-focused full-stack application featuring:
-- User authentication and authorization
-- Database-driven backend APIs
-- Structured backend logic with scalable architecture
-
-Designed as a foundation for future feature expansion.
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-VersionControl-1f2937?style=for-the-badge&logo=git&logoColor=f05032" />
+  <img src="https://img.shields.io/badge/GitHub-Repository-1f2937?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-Editor-1f2937?style=for-the-badge&logo=visualstudiocode&logoColor=007acc" />
+</p>
 
 ---
 
-### Customer Churn Analytics Dashboard (Beginner Project)
-End-to-end data analysis project focused on:
-- Cleaning and exploring customer data
-- Identifying churn patterns
-- Presenting insights through dashboards
+## 📌 Featured Projects
 
-This project supports my understanding of how data informs product and
-engineering decisions.
-
----
-
-## Current Direction
-
-- Deepening backend development fundamentals  
-- Improving API design and authentication workflows  
-- Strengthening application structure and system thinking  
-- Building real-world full-stack projects  
+### 🔹 CKW – Full-Stack Platform
+- JWT-based authentication system  
+- REST API backend architecture  
+- MongoDB-integrated data layer  
+- Modular and scalable project structure  
 
 ---
 
-## Contact
+### 🔹 Prompt2Site
+- Dynamic content generation workflow  
+- Structured frontend-backend integration  
+- Clean API-driven implementation  
 
-If you’d like to discuss projects, collaboration, or opportunities:
+---
+
+### 🔹 MentorAI
+- AI-driven prompt processing  
+- API-based backend structure  
+- Designed for scalable AI feature expansion  
+
+---
+
+### 🔹 Customer Intelligence Analytics
+- Data cleaning & preprocessing  
+- Pattern identification  
+- Insight visualization via dashboards  
+
+---
+
+## 🎯 Current Focus
+
+- Backend system design  
+- API security & middleware flow  
+- Scalable architecture patterns  
+- Production-level full-stack applications  
+
+---
+
+## 📫 Contact
 
 <p align="center">
   <a href="mailto:royalkingtarun.2007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-0B1020?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/royalkingtarun2007-commits">
-    <img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-0B1020?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
