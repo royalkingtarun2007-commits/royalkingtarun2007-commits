@@ -13,7 +13,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=999999&color=1F6FEB&width=480&lines=const+dev+%3D+%7B+python%3A+true%2C+aiSystems%3A+true%2C+fullStack%3A+true+%7D" />
 
-Computer Science Engineering student (**CGPA 9.75**) building production **Python backends, AI workflow automations, and full-stack LLM applications** — from deterministic multi-stage pipelines (idempotency, retries, DLQs, PII redaction) to RAG knowledge platforms and developer tooling.
+Computer Science Engineering student (**CGPA 9.3**) building production **Python backends, AI workflow automations, and full-stack LLM applications** — from deterministic multi-stage pipelines (idempotency, retries, DLQs, PII redaction) to RAG knowledge platforms and developer tooling.
 
 ---
 
